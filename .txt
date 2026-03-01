@@ -1,0 +1,4 @@
+get-> server se data fetch karvao tab use karte h
+post=> server pe data send karna ho
+patch=> server pe already data ho oor use update karna ho tab 
+delete=> server pr data hai oor use delete karna ho tab
